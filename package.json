@@ -1,0 +1,14 @@
+{
+  "name": "nexus-gallery",
+  "version": "1.0.0",
+  "description": "Nexus Gallery: recorrido virtual 3D en primera persona con Three.js",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "@napi-rs/canvas": "^0.1.60",
+    "three": "0.128.0"
+  }
+}
